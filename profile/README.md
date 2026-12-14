@@ -4,7 +4,7 @@
 
 **Africa's integrated digital ecosystem.** One group building the businesses, skills and advice that help African producers and households earn more and weather shocks.
 
-Technophiles Conglomerate Africa brings together an advisory practice, seven venture companies, a foundation in formation and a youth arm. Each arm has its own job, its own accounts and its own rules. Founded in 2024 in Nairobi, Kenya, by Perminus Nyangena.
+Technophiles Conglomerate Africa brings together an advisory practice, seven venture companies, a foundation in formation and a youth arm. Each arm has its own job, its own accounts and its own rules. Founded in 2024 in Nairobi, Kenya, by [Perminus Nyangena](https://perminusnyangena.com).
 
 ## Seven ventures
 
@@ -40,5 +40,5 @@ Advisory is operating. The seven ventures are legally registered in Kenya and in
 
 * Website: [technophilesafrica.com](https://technophilesafrica.com)
 * Enquiries: contact@technophilesafrica.com
-* Founder: Perminus Nyangena, perminus@technophilesafrica.com
+* Founder: [Perminus Nyangena](https://perminusnyangena.com), perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
