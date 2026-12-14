@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="420"></p>
+
 # Technophiles Conglomerate Africa
 
 **Africa's integrated digital ecosystem.** One group building the businesses, skills and advice that help African producers and households earn more and weather shocks.
